@@ -1,0 +1,81 @@
+{
+ "areas": 39,
+ "palmerston_areas": 9,
+ "years": [
+  2001,
+  2025
+ ],
+ "total": {
+  "2001": 92936,
+  "2025": 134952
+ },
+ "palmerston": {
+  "2001": 22325,
+  "2011": 29290,
+  "2025": 43006,
+  "added": 20681,
+  "share_added_pct": 49.2,
+  "share_2001_pct": 24,
+  "share_2025_pct": 31.9
+ },
+ "added": 42016,
+ "south": {
+  "2001": 7,
+  "2011": 7,
+  "2012": 402,
+  "2025": 9070
+ },
+ "rosebery": {
+  "2001": 955,
+  "2025": 7223
+ },
+ "fell": {
+  "names": [
+   "Moulden",
+   "Driver",
+   "Woodroffe",
+   "Gray"
+  ],
+  "fewer": 756,
+  "each": [
+   [
+    "Moulden",
+    -365
+   ],
+   [
+    "Driver",
+    -142
+   ],
+   [
+    "Woodroffe",
+    -134
+   ],
+   [
+    "Gray",
+    -115
+   ]
+  ]
+ },
+ "steps": [
+  [
+   "Darwin and Palmerston, 2001 to 2025",
+   "92,936 people in 2001, 134,952 in 2025 (preliminary). Each of the 39 areas (ABS SA2s, about the size of a suburb) stands as tall as its people; its colour is the people added since 2001."
+  ],
+  [
+   "Half the growth, a quarter of the people",
+   "Palmerston's 9 areas had 24% of the people in 2001. They added 20,681 of the 42,016 new people since: 49%."
+  ],
+  [
+   "From 7 people to 9,070",
+   "Palmerston - South had 7 residents in 2011 and 9,070 in 2025, the most people of the 39 areas."
+  ],
+  [
+   "Rosebery - Bellamack",
+   "955 people in 2001, 7,223 in 2025."
+  ],
+  [
+   "Four older areas, fewer people",
+   "Moulden, Driver, Woodroffe and Gray had 756 fewer people between them in 2025 than in 2001."
+  ]
+ ]
+}
